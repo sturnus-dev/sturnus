@@ -1,0 +1,3 @@
+[advisories]
+# Transitive unmaintained crates are only actionable upstream.
+unmaintained = "workspace"
