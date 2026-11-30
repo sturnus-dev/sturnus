@@ -2,7 +2,7 @@
 name = "sturnus"
 version = "5.3.1"
 edition = "2021"
-rust-version = "1.87"
+rust-version = "1.89"
 authors = ["Danny Boland <danny@boland.dev>"]
 license = "MIT"
 description = "OpenAI-compatible LLM proxy sidecar that routes across providers by live latency and error rate"
