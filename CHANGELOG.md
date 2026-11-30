@@ -9,6 +9,15 @@ rename it.
 Releases up to and including 4.3.0 were published under the `llmrouter` name;
 their history lives in the git log and tags.
 
+## [5.3.1] - 2026-11-30
+
+### Security
+
+- **Patched dependencies** on the outbound TLS and HTTP/2 path: rustls 0.23.46
+  (RUSTSEC-2026-0285, -0346, -0348, -0349), rustls-webpki 0.103.17
+  (RUSTSEC-2026-0382), webpki-root-certs 1.0.12 (RUSTSEC-2026-0383), h2 0.4.21
+  (RUSTSEC-2026-0258) and url 2.5.9 (RUSTSEC-2026-0592).
+
 ## [5.3.0] - 2026-08-25
 
 ### Added
