@@ -29,7 +29,7 @@ anyhow = "1"
 shellexpand = { version = "3", default-features = false, features = ["base-0"] }
 dotenvy = "0.15"
 prometheus = { version = "0.14", default-features = false }
-gcp_auth = "0.12"
+gcp_auth = "0.13"
 uuid = { version = "1", features = ["v4"] }
 rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12", "logging"] }
 
