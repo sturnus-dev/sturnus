@@ -9,6 +9,19 @@ rename it.
 Releases up to and including 4.3.0 were published under the `llmrouter` name;
 their history lives in the git log and tags.
 
+## [5.3.2] - 2026-12-22
+
+### Fixed
+
+- Replaced the yanked `pin-project-lite` 0.2.17 in the lockfile with 0.2.19
+  and updated Serde to 1.0.230.
+
+### Changed
+
+- Outbound TLS now uses AWS-LC through rustls 0.23.49, matching the provider
+  used by `gcp_auth` 0.13.1.
+- Building from source now requires Rust 1.89 or newer, up from 1.87.
+
 ## [5.3.1] - 2026-11-30
 
 ### Security
