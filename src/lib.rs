@@ -11,11 +11,11 @@ pub mod server;
 pub mod trace;
 pub mod tracker;
 
-/// Install ring as the process-wide rustls crypto provider. Idempotent.
+/// Install AWS-LC as the process-wide rustls crypto provider. Idempotent.
 pub fn init_crypto() {
     use std::sync::Once;
     static ONCE: Once = Once::new();
     ONCE.call_once(|| {
-        let _ = rustls::crypto::ring::default_provider().install_default();
+        let _ = rustls::crypto::aws_lc_rs::default_provider().install_default();
     });
 }
